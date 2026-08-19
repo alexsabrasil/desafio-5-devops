@@ -1,4 +1,4 @@
-# Desafio 5 - DevOps
+# Desafio 5 - Treinamento DevOps - Aponti Academy | FAP 2026
 
 Laboratório prático de DevOps utilizando Node.js, Docker, Terraform e LocalStack.
 
@@ -213,4 +213,5 @@ terraform plan
 ### Autora
 Alê Tavares
 
-### Aponti - Academy Treinamento DevOps | FAP 2026
+### Professor
+Bruno Álexy 
