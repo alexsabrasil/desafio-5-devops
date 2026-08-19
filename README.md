@@ -122,17 +122,20 @@ Invoke-RestMethod `
 ### Foi criado um ```Dockerfile``` para containerização da API.
 
 ### Build da imagem
-```docker build -t desafio5-api:latest .
+```text
+docker build -t desafio5-api:latest .
 ```
 
 ### Executar o container
-```docker run -d 
+```text
+docker run -d 
   --name desafio5-api-container 
   -p 3006:3000 
   desafio5-api:latest
 ```
 ### Verificar o container
- ```docker ps
+ ```text
+docker ps
  ```
 ## 7. Terraform e LocalStack
 ### O LocalStack foi utilizado para simular serviços AWS localmente, evitando a necessidade de provisionar recursos em uma conta AWS real.
@@ -140,24 +143,29 @@ Invoke-RestMethod `
 ### O Terraform foi configurado para utilizar o endpoint local do serviço EC2.
 
 ### Inicialização
-```cd terraform
+```text
+cd terraform
 terraform init
 ```
 
 ### Formatação
-```terraform fmt
+```text
+terraform fmt
 ```
 
 ### Validação
-```terraform validate
+```text
+terraform validate
 ```
 
 ### Planejamento
-```terraform plan
+```text
+terraform plan
 ```
 
 ### Provisionamento
-```terraform aplly
+```text
+terraform aplly
 ```
 
 ## 8. Automação com User Data
@@ -173,13 +181,15 @@ terraform init
 6. Inicialização da aplicação em segundo plano.
 
 ### Foi configrado hcl
-```user_data_replace_on_change = true
+```text
+user_data_replace_on_change = true
 ```
 
 ## 9. Verificação do estado do Terraform
 
 ### Os recursos gerenciados foram consultados com:
-```terraform state list
+```text
+terraform state list
 terraform plan
 ```
 ## Resultado do treinamento
